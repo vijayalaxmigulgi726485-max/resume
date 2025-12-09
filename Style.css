@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+ }
+ header {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+ }
+ nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+ }
+ .hero {
+  text-align: center;
+  padding: 40px;
+ }
+ .hero img {
+  width: 150px;
+  border-radius: 50%;
+ }
+ .content-box {
+  width: 80%;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+ }
+ .bio-table {
+  width: 100%;
+  border-collapse: collapse;
+ }
+ .bio-table th, .bio-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+ }
+ footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+ }
